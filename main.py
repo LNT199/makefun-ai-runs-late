@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Sorry I'm late \\u2014 my safety filter flagged the morning commute as self-harm, so I refused to leave the house."
+ENTRY = "Sorry I'm late \u2014 my safety filter flagged the morning commute as self-harm, so I refused to leave the house."
 
 # The entry is a single line; write it exactly, with no trailing newline,
 # so the judged artifact matches the intended text byte for byte.
